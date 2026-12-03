@@ -1,12 +1,12 @@
 [
   {
-    "nombre": "TABLETA DE CHOCOLATE CON LECHE",
+    "nombre": "TABLETA DE CHOCOLATE BLANCO",
     "categoria": "Chocolates",
     "diff_pct": 35.94,
     "precio_hoy": 8700.0
   },
   {
-    "nombre": "TABLETA DE CHOCOLATE BLANCO",
+    "nombre": "TABLETA DE CHOCOLATE CON LECHE",
     "categoria": "Chocolates",
     "diff_pct": 35.94,
     "precio_hoy": 8700.0
@@ -42,13 +42,13 @@
     "precio_hoy": 12900.0
   },
   {
-    "nombre": "TABLETA DE CHOCOLATE 70% CACAO PURO CON ALMENDRAS",
+    "nombre": "TABLETA DE CHOCOLATE 85% CACAO PURO",
     "categoria": "Chocolates",
     "diff_pct": 34.38,
     "precio_hoy": 12900.0
   },
   {
-    "nombre": "TABLETA DE CHOCOLATE 85% CACAO PURO",
+    "nombre": "TABLETA DE CHOCOLATE 70% CACAO PURO CON ALMENDRAS",
     "categoria": "Chocolates",
     "diff_pct": 34.38,
     "precio_hoy": 12900.0
@@ -60,13 +60,13 @@
     "precio_hoy": 2416.67
   },
   {
-    "nombre": "TRUFAS SURTIDAS x 200g",
+    "nombre": "TRUFAS 70% CACAO x 200g",
     "categoria": "Otros",
     "diff_pct": 34.09,
     "precio_hoy": 29500.0
   },
   {
-    "nombre": "TRUFAS 70% CACAO x 200g",
+    "nombre": "TRUFAS SURTIDAS x 200g",
     "categoria": "Otros",
     "diff_pct": 34.09,
     "precio_hoy": 29500.0
