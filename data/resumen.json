@@ -1,14 +1,14 @@
 {
   "variacion_dia": 0.0,
-  "variacion_mes": 2.64,
-  "total_productos": 20,
+  "variacion_mes": 2.52,
+  "total_productos": 21,
   "categorias": {
     "Cajas y Packs": {
       "total": 1,
       "variacion_dia": 0.0
     },
     "Alfajores": {
-      "total": 8,
+      "total": 9,
       "variacion_dia": 0.0
     },
     "Havannets": {
