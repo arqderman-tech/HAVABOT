@@ -1,24 +1,24 @@
 {
-  "variacion_dia": 0.0,
-  "variacion_mes": 0.0,
+  "variacion_dia": 3.93,
+  "variacion_mes": 3.93,
   "total_productos": 12,
   "categorias": {
     "Alfajores": {
       "total": 1,
-      "variacion_dia": 0.0
+      "variacion_dia": 4.0
     },
     "Havannets": {
       "total": 2,
-      "variacion_dia": 0.0
+      "variacion_dia": 3.77
     },
     "Otros": {
       "total": 4,
-      "variacion_dia": 0.0
+      "variacion_dia": 3.7
     },
     "Chocolates": {
       "total": 5,
-      "variacion_dia": 0.0
+      "variacion_dia": 4.17
     }
   },
-  "fecha_actualizacion": "2026-12-28"
+  "fecha_actualizacion": "2026-12-29"
 }
